@@ -106,7 +106,7 @@ O LojaLock é um controle de acesso **local e prático** para computadores de lo
 
 ## Créditos e Agradecimentos
 
-Agradecimento especial à **Hemely Menetrier** — este projeto só existe por causa dela e foi refinado com base nos testes reais e no feedback de debug que ela enviou.
+Agradecimento especial à **[Hemely Menetrier](https://github.com/HemelyMenetrier)** — este projeto só existe por causa dela e foi refinado com base nos testes reais e no feedback de debug que ela enviou.
 
 ## Contribuições
 
