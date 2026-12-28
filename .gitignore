@@ -1,0 +1,27 @@
+# Build & Installer outputs
+dist/
+build/
+installer_output/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Local data / logs
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+*.log
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
