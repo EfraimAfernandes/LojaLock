@@ -104,6 +104,10 @@ O instalador final será gerado em `installer_output\LojaLock_Setup.exe`.
 
 O LojaLock é um controle de acesso **local e prático** para computadores de loja/uso diário. Usuários com privilégios de Administrador no Windows que conheçam ferramentas avançadas do sistema (como Gerenciador de Tarefas em modo elevado, Prompt de Comando ou `icacls`) podem contornar o bloqueio.
 
+## Créditos e Agradecimentos
+
+Agradecimento especial à **Hemely Menetrier** — este projeto só existe por causa dela e foi refinado com base nos testes reais e no feedback de debug que ela enviou.
+
 ## Contribuições
 
 Sugestões, correções e melhorias são bem-vindas! Abra uma *issue* ou envie um *pull request*.
